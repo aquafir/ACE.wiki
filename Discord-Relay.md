@@ -3,7 +3,7 @@
 * Add [Discord.Net](https://www.nuget.org/packages/Discord.Net/) from Nuget to `ACE.Server`.
 
   * Unfortunately adding this requires you to make some changes to ACE due to a [conflict between EF Core and async LINQ](https://entityframeworkcore.com/knowledge-base/60347952/ambiguous-call-when-using-linq-extension-method-on-dbset-t-).
-  * To fix, do a Find-Replace with Regex in `ACE.Server` for these in:
+  * To fix, do a Find-Replace with Regex in `ACE.Server` for these:
     * `(= from.+$)`
       ...with:
       `$1.AsQueryable()`
