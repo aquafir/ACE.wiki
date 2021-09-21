@@ -15,7 +15,10 @@
 
   * Set the RELAY_CHANNEL_ID to the channel ID used to mirror messages
   * Set other options if you'd like.
-  * Create a bot, add it to your channel, and supply the credentials you get from it.
+
+* Create a bot as described below.
+  * Add it to your channel. 
+  * Supply the credentials you get from it in `DiscordRelay`.
 
 * Add this to the constructor of `GameMessageTurbineChat`:
   `ACE.Server.ACX.Discord.DiscordRelay.RelayIngameChat(message, senderName, chatType, channel, senderID, chatNetworkBlobType, chatNetworkBlobDispatchType);`
