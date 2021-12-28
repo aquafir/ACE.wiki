@@ -2,10 +2,12 @@ Outdoor positions in ACE involve a landblock (0-255 for X and Y, further divided
 
 Using the `/loc` command you get the landblock and cell in a DWORD, followed by the position, followed by a quaternion for the rotation:
 
+```
 13.3N, 34.9E-->
 0xAB900001 [10.000000 10.000000 44.005001] ...
 AB      90     0001   [10.000000 10.000000 44.005001]
 lbX     lbY    cell   positionX  positionY positionZ 
+```
 
 Cartesian coordinates fall within -102 and +102, starting from the bottom-left (SW) and ending at the top-right (NE).  The conversion between units is:
 
