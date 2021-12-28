@@ -26,7 +26,6 @@ uint landblockY = ((rawLandblock >> 16) & 0xFF);
 coordX = (landblockX * 192 + positionX) / 240 - 102;
 coordY = (landblockY * 192 + positionY) / 240 - 102;
 }
-
 ```
 
 To check if a landblock and cell are indoors you mask out the landblock and check if the cell is above 0x0100:
