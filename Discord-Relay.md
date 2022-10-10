@@ -34,10 +34,6 @@
 
 # Your Bot
 
-I was going to leave the credentials for the [bot I made](https://discord.com/api/oauth2/authorize?client_id=885963682411077663&permissions=8&scope=bot) in the repo but Discord scans and automatically invalidates them.  Better for you to make your own, anyways.
-
-
-
 * Create (and customize if you want) an application at the [Developers Portal](https://discord.com/developers/applications/)
 * Add a bot to the application under the `Bot` tab
   * Copy the `Token` to log in with the bot
@@ -46,3 +42,7 @@ I was going to leave the credentials for the [bot I made](https://discord.com/ap
   * Under `Permissions` add what's needed or go with `Administrator` for testing
 * Go to the copied URL to add the bot to your Discord channel
 
+# Channel ID
+
+* Make sure you've in developer mode in Discord under `Settings`->`Advanced`
+* `Right-click` the desired channel and `Copy ID`
